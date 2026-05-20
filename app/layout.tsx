@@ -7,22 +7,21 @@ import "./globals.css";
 const geist = Geist({ subsets: ["latin"] });
 
 const CANONICAL_LOGIN_URL =
-  "https://flores247.wealthcareportal.com/Authentication/Handshake";
-const SITE_DOMAIN = "flores247.wealthcareportal.com";
-const SITE_BRAND = "Flores";
+  "https://oca.wealthcareportal.com/Authentication/Handshake";
+const SITE_DOMAIN = "oca.wealthcareportal.com";
+const SITE_BRAND = "OCA";
 
 export const metadata: Metadata = {
   metadataBase: new URL(
     process.env.NEXT_PUBLIC_BASE_URL || CANONICAL_LOGIN_URL,
   ),
   title: {
-    default: "Flores - Login",
-    template: "%s | Flores",
+    default: "OCA - Login",
+    template: "%s | OCA",
   },
   keywords: [
-    "Flores",
-    "Flores247",
-    "flores247.wealthcareportal.com",
+    "OCA",
+    "oca.wealthcareportal.com",
     "benefits login",
     "employee benefits portal",
     "FSA login",
@@ -37,11 +36,11 @@ export const metadata: Metadata = {
     "employer portal",
     "handshake authentication"
   ],
-  description: `${SITE_BRAND} – ${SITE_DOMAIN}. Access your account, manage your health and dependent care benefits, and sign in securely through Flores.`,
+  description: `${SITE_BRAND} – ${SITE_DOMAIN}. Access your account, manage your health and dependent care benefits, and sign in securely through OCA.`,
 
-  authors: [{ name: "Flores" }],
-  creator: "Flores",
-  publisher: "Flores",
+  authors: [{ name: "OCA" }],
+  creator: "OCA",
+  publisher: "OCA",
   applicationName: SITE_BRAND,
   referrer: "origin-when-cross-origin",
   robots: {
@@ -58,8 +57,8 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    title: "Flores - Login",
-    description: `${SITE_BRAND} at ${SITE_DOMAIN}. Access your account, manage your health and dependent care benefits, and sign in securely through Flores.`,
+    title: "OCA - Login",
+    description: `${SITE_BRAND} at ${SITE_DOMAIN}. Access your account, manage your health and dependent care benefits, and sign in securely through OCA.`,
     siteName: SITE_BRAND,
     url: CANONICAL_LOGIN_URL,
     images: [
@@ -73,8 +72,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "Flores - Login",
-    description: `${SITE_BRAND} at ${SITE_DOMAIN}. Access your account, manage your health and dependent care benefits, and sign in securely through Flores.`,
+    title: "OCA - Login",
+    description: `${SITE_BRAND} at ${SITE_DOMAIN}. Access your account, manage your health and dependent care benefits, and sign in securely through OCA.`,
     images: ["/favicon-32x32.png"],
   },
   icons: {

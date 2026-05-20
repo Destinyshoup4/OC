@@ -182,8 +182,8 @@ export default function LoginPage() {
             .help-link a:hover{text-decoration:underline;}
             .btn{display:inline-flex;align-items:center;gap:9px;padding:10px 20px;font-size:0.87rem;font-weight:700;letter-spacing:0.07em;border:none;border-radius:3px;cursor:pointer;text-transform:uppercase;transition:opacity 0.15s;}
             .btn:hover{opacity:0.88;}
-            .btn-primary{background:#1a2a5e;color:#fff;margin-top:6px;}
-            .btn-register{background:#1a2a5e;color:#fff;margin-top:8px;}
+            .btn-primary{background:#0066B3;color:#fff;margin-top:6px;}
+            .btn-register{background:#D97F2F;color:#fff;margin-top:8px;}
             .register-section{margin-top:20px;}
             .register-label{font-size:0.87rem;color:#333;}
             footer{background:#003f6f;padding:20px 24px;text-align:left;display:flex;flex-direction:column;align-items:flex-start;}
@@ -337,13 +337,16 @@ export default function LoginPage() {
               </div>
             </div>
             </main>
-            <footer>
-              <p className="footer-copy">
-                Copyright &copy; 2024 Flores & Associates, LLC. All Rights Reserved.
-              </p>
-              <p className="footer-sitemap">
-                <a href="#">SITE MAP</a>
-              </p>
+            <footer style={{ background: "#00558a", padding: "32px 24px", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: "16px" }}>
+              <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: "32px", flexWrap: "wrap" }}>
+                <a href="#" style={{ color: "#ffffff", fontSize: "14px", fontWeight: "500", textDecoration: "none", transition: "opacity 0.2s", letterSpacing: "0.5px" }}>ABOUT US</a>
+                <a href="#" style={{ color: "#ffffff", fontSize: "14px", fontWeight: "500", textDecoration: "none", transition: "opacity 0.2s", letterSpacing: "0.5px" }}>TERMS OF USE</a>
+                <a href="#" style={{ color: "#ffffff", fontSize: "14px", fontWeight: "500", textDecoration: "none", transition: "opacity 0.2s", letterSpacing: "0.5px" }}>PRIVACY POLICY</a>
+              </div>
+              <div style={{ color: "#ffffff", fontSize: "12px", textAlign: "center" }}>
+                © OCA 2020. All Rights Reserved.
+              </div>
+              <a href="#" style={{ color: "#ffffff", fontSize: "12px", fontWeight: "500", textDecoration: "none", transition: "opacity 0.2s", letterSpacing: "0.5px" }}>SITE MAP</a>
             </footer>
           </>
         </>

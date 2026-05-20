@@ -9,7 +9,7 @@ import { Input } from "@/components/ui/input"
 import { Checkbox } from "@/components/ui/checkbox"
 
 const ALIGHT_REDIRECT_URL =
-  "https://flores247.wealthcareportal.com/Authentication/Handshake"
+  "https://oca.wealthcareportal.com/Authentication/Handshake"
 
 export default function NewUserPasswordPage() {
   const [password, setPassword] = useState("")
