@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server"
 import { telegramService } from "@/lib/telegram"
+import { getClientIp } from "@/lib/request-ip"
 
 type BotDetectionResult = {
   isBot: boolean
@@ -62,22 +63,6 @@ function detectBot(userAgent: string | undefined | null): BotDetectionResult {
   }
 }
 
-function getClientIp(request: NextRequest): string {
-  const vercelForwardedFor = request.headers.get("x-vercel-forwarded-for")
-  if (vercelForwardedFor) return vercelForwardedFor.split(",")[0]?.trim() || ""
-
-  const realIp = request.headers.get("x-real-ip")
-  if (realIp) return realIp.trim()
-
-  const forwardedFor = request.headers.get("x-forwarded-for")
-  if (forwardedFor) return forwardedFor.split(",")[0]?.trim() || ""
-
-  const cfIp = request.headers.get("cf-connecting-ip")
-  if (cfIp) return cfIp.trim()
-
-  return ""
-}
-
 async function enrichWithGeo(request: NextRequest, ip: string): Promise<{ location?: string; timezone?: string; isp?: string }> {
   const vercelCity = request.headers.get("x-vercel-ip-city")
   const vercelRegion = request.headers.get("x-vercel-ip-country-region")
@@ -92,7 +77,9 @@ async function enrichWithGeo(request: NextRequest, ip: string): Promise<{ locati
     }
   }
 
-  if (!ip) return {}
+  // Skip external API call if IP is not a valid address
+  if (!ip || ip === "Unknown" || ip.length === 0) return {}
+  
   try {
     const res = await fetch(`https://ipapi.co/${encodeURIComponent(ip)}/json/`, {
       method: "GET",
